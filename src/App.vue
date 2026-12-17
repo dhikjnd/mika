@@ -5,7 +5,7 @@ const STORAGE_KEY = 'mubu-todo-items-v1'
 
 const todos = ref([])
 const newTodoText = ref('')
-const dayTag = ref('今天')
+const dayTag = ref('昨天')
 const activeFilter = ref('all')
 const openMenuId = ref(null)
 const editingId = ref(null)
